@@ -162,7 +162,7 @@
             <button class="nav-btn w-full text-left px-4 py-3 rounded-lg text-white bg-white/10 border-l-4 border-premium-yellow hover:bg-white/5 transition-all font-medium active-nav" data-target="home">Overview</button>
             <button class="nav-btn w-full text-left px-4 py-3 rounded-lg text-gray-400 hover:text-white hover:bg-white/5 transition-all font-medium" data-target="magnetism">4.1 Magnetism</button>
             <button class="nav-btn w-full text-left px-4 py-3 rounded-lg text-gray-400 hover:text-white hover:bg-white/5 transition-all font-medium" data-target="quantities">4.2 Electrical Quantities</button>
-            <button class="nav-btn w-full text-left px-4 py-3 rounded-lg text-gray-400 hover:text-white hover:bg-white/5 transition-all font-medium" data-target="charge-conduction">4.2 Charge, Conduction & Circuits</button>
+            <button class="nav-btn w-full text-left px-4 py-3 rounded-lg text-gray-400 hover:text-white hover:bg-white/5 transition-all font-medium" data-target="charge-conduction">4.2–4.3 Charge, Conduction & Electric Circuits</button>
             <button class="nav-btn w-full text-left px-4 py-3 rounded-lg text-gray-400 hover:text-white hover:bg-white/5 transition-all font-medium" data-target="practical">4.4 Practical Electricity</button>
             <button class="nav-btn w-full text-left px-4 py-3 rounded-lg text-gray-400 hover:text-white hover:bg-white/5 transition-all font-medium" data-target="elec-safety">4.4 Uses & Electrical Safety</button>
             <button class="nav-btn w-full text-left px-4 py-3 rounded-lg text-gray-400 hover:text-white hover:bg-white/5 transition-all font-medium" data-target="em-effects">4.5 EM Effects</button>
@@ -233,10 +233,10 @@
             </div>
             
             <div class="info-card blue">
-                <p><span class="term">Magnetic Field:</span> A defined region in which a magnetic pole experiences a force. The field lines always travel from the North pole to the South pole.</p>
+                <p><span class="term">Magnetic Field:</span> A defined region in which a magnetic pole experiences a force. Outside a bar magnet, magnetic field lines run from the North pole to the South pole. Inside the magnet, they return from South to North, forming continuous closed loops. At any point, the field direction is the direction in which a north pole of a small compass would be pushed. Closer field lines represent a stronger magnetic field.</p>
             </div>
 
-            <!-- NEW: Methods of Magnetisation & Demagnetisation -->
+            <!-- NEW: Methods of Magnetisation & Demagnetisation <span class="text-xs font-semibold text-premium-yellow">ENRICHMENT — not a specified 5054 learning objective</span> -->
             <h3 class="text-2xl font-bold text-white mt-10 mb-4">Methods of Magnetisation & Demagnetisation</h3>
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
                 <div class="glass-panel p-6 rounded-xl border border-gray-800">
@@ -288,8 +288,8 @@
                     <h3 class="text-2xl font-bold text-white mb-4">Definitions & In-Depth Explanation</h3>
                     <ul class="space-y-4 text-gray-300">
                         <li><strong class="text-white">Induced Magnetism:</strong> When an unmagnetised magnetic material is placed in a magnetic field, it temporarily becomes a magnet. The pole induced nearest the magnet is always the opposite of the inducing pole.</li>
-                        <li><strong class="text-white">Magnetic Shielding:</strong> Soft iron can be used to protect sensitive equipment from magnetic fields. The field lines prefer to travel through the permeable iron rather than the air.</li>
-                        <li><strong class="text-white">Domain Theory (In-Depth):</strong> Magnetic materials consist of tiny atomic magnets called "domains". In an unmagnetised state, domains point in random directions, cancelling each other out. When magnetised, these domains align in the same direction.</li>
+                        <li><strong class="text-white">Magnetic shielding (enrichment):</strong> Soft iron can provide a low-reluctance path for magnetic flux and may be used to reduce the field in a protected region. This is additional background, not a specified 5054 learning objective.</li>
+                        <li><strong class="text-white">Domain theory (enrichment):</strong> A model in which regions of aligned magnetic moments are called domains. It can help explain magnetisation, but detailed domain theory is not required by the 5054 syllabus.</li>
                     </ul>
                 </div>
                 <div class="glass-panel p-6 rounded-xl border-t-2 border-gray-700">
@@ -326,7 +326,7 @@
 
             <div class="glass-panel p-6 rounded-xl mb-8">
                 <h3 class="text-xl text-white font-bold mb-2">Interactive: Electric Field Simulator</h3>
-                <p class="text-sm text-gray-400 mb-4">Drag the positive (Red) and negative (Blue) test charges to see how the electric field vectors (arrows) change in real-time based on Coulomb's Law.</p>
+                <p class="text-sm text-gray-400 mb-4">Explore the direction and pattern of electric fields around positive and negative charges. The simulator is a visual aid; quantitative use of Coulomb's law is not required by this syllabus.</p>
                 <div class="canvas-container shadow-glow-red">
                     <canvas id="efieldCanvas" height="300"></canvas>
                 </div>
@@ -415,7 +415,7 @@
                     <ul class="space-y-4 text-gray-300">
                         <li><strong class="text-white">Filament Lamp (Non-Ohmic):</strong> As voltage increases, the current increases, which causes the filament to heat up. This increase in temperature causes the atoms in the metal lattice to vibrate more, increasing resistance. Hence, the graph curves, showing a decreasing gradient.</li>
                         <li><strong class="text-white">Electromotive Force (e.m.f):</strong> The electrical work done by a source in moving a unit charge around a complete circuit. ($E = W/Q$). While similar to p.d., e.m.f refers strictly to the energy *supplied* to the circuit.</li>
-                        <li><strong class="text-white">Factors affecting Resistance:</strong> A wire's resistance is given by $R = \rho L / A$. Increasing length ($L$) increases resistance. Increasing cross-sectional area ($A$) (thicker wire) decreases resistance.</li>
+                        <li><strong class="text-white">Factors affecting Resistance:</strong> For a wire of the same material and at the same temperature, resistance is directly proportional to its length and inversely proportional to its cross-sectional area. The equation $R = \rho L / A$ is additional extension; the syllabus requires these proportional relationships.</li>
                     </ul>
                 </div>
                 <div class="glass-panel p-6 rounded-xl border-t-2 border-gray-700">
@@ -443,7 +443,7 @@
         <!-- ========================================== -->
         <section id="charge-conduction" class="content-section max-w-4xl mx-auto">
             <h2 class="text-3xl md:text-4xl font-bold text-white mb-8 flex items-center">
-                <span class="bg-premium-blue text-white px-3 py-1 rounded mr-4 text-xl">4.2</span> Charge, Conduction & Circuit Sources
+                <span class="bg-premium-blue text-white px-3 py-1 rounded mr-4 text-xl">4.2</span> Electrical Charge, Conductors & Electric Circuits
             </h2>
 
             <!-- 1. ELECTROSTATIC CHARGING BY FRICTION -->
@@ -490,7 +490,7 @@
             </div>
 
             <div class="info-card green mb-8">
-                <p><span class="term">Everyday examples & applications:</span> Rubbing a balloon on your hair makes it stick to a wall (induced attraction); a comb pulled through dry hair picks up small bits of paper; clothes "crackle" and cling together after tumble-drying because different fabrics rub together and charge up; a Van de Graaff generator uses a moving rubber belt rubbing against rollers to build up a huge charge; photocopiers and laser printers use charged drums by friction/light to attract toner powder onto paper.</p>
+                <p><span class="term">Everyday examples & applications:</span> Rubbing a balloon on your hair makes it stick to a wall (induced attraction); a comb pulled through dry hair picks up small bits of paper; clothes "crackle" and cling together after tumble-drying because different fabrics rub together and charge up; a Van de Graaff generator uses a moving belt and charge transfer to build up a large charge. Photocopiers and laser printers use electrostatic charge patterns on a photoconductive drum; they are not simply examples of charging by friction.</p>
             </div>
             <div class="info-card">
                 <p><span class="term">💡 Exam tip:</span> Always describe charging in terms of <strong>electron transfer</strong>, not "charge is created". State clearly which object loses electrons (→ positive) and which gains electrons (→ negative), and that the magnitude of charge gained equals the magnitude lost — charge is conserved.</p>
@@ -725,8 +725,9 @@
             </h2>
 
             <div class="info-card">
-                <p><span class="term">Electrical Power ($P$):</span> The rate at which electrical energy is transferred by an electric circuit. Measured in Watts ($W$).</p>
-                <div class="formula-text text-white">$$ P = VI \quad \text{and} \quad E = Pt $$</div>
+                <p><span class="term">Electrical Power ($P$):</span> The rate at which electrical energy is transferred. Power is measured in watts (W).</p>
+                <div class="formula-text text-white">$ P = IV \qquad E = IVt $</div>
+                <p class="text-sm text-gray-400 mt-3">When power is constant, $E=Pt$ is an equivalent form. Use volts, amperes and seconds for the SI calculation.</p>
             </div>
 
             <div class="glass-panel p-6 rounded-xl border border-gray-800 mb-10">
@@ -942,7 +943,7 @@
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-10">
                 <div class="glass-panel p-6 rounded-xl border-t-2 border-premium-blue">
                     <h4 class="text-lg font-bold text-premium-blue mb-2">Earthed Metal Casing</h4>
-                    <p class="text-sm text-gray-300">Appliances with a metal (conducting) outer case are connected to the earth wire. If the live wire ever touches the casing accidentally, the earth wire instantly provides a safe, low-resistance path for the fault current, blowing the fuse and cutting power — the case never stays "live" long enough to shock someone.</p>
+                    <p class="text-sm text-gray-300">Appliances with a metal (conducting) outer case are connected to the earth wire. If the live wire touches the casing, the earth conductor provides a low-resistance path for fault current so the protective device can disconnect the supply. The casing may become live during the fault, so never touch or use a faulty appliance.</p>
                 </div>
                 <div class="glass-panel p-6 rounded-xl border-t-2 border-premium-yellow">
                     <h4 class="text-lg font-bold text-premium-yellow mb-2">Double Insulation</h4>
@@ -1110,7 +1111,7 @@
 
             <!-- Induction Simulator -->
             <div class="glass-panel p-6 rounded-xl mb-10 border border-gray-800 mt-6">
-                <h3 class="text-xl text-white font-bold mb-2">Interactive: Electromagnetic Induction</h3>
+                <h3 class="text-xl text-white font-bold mb-2"><div class="glass-panel p-6 rounded-xl border-l-4 border-premium-blue mt-8"><h3 class="text-2xl font-bold text-white mb-4">Additional 4.5 Electromagnetic Effects — Required Content</h3><div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-gray-300 leading-relaxed"><div><h4 class="text-lg font-bold text-white mb-2">Relays and loudspeakers</h4><p><strong>Relay:</strong> A small current in an electromagnet attracts an iron armature, opening or closing a separate switch circuit. This allows a low-current circuit to control another circuit.</p><p class="mt-3"><strong>Loudspeaker:</strong> A varying current in a coil produces a changing magnetic field. The coil interacts with the permanent magnet's field, so the coil and attached cone vibrate and produce sound.</p></div><div><h4 class="text-lg font-bold text-white mb-2">Parallel current-carrying conductors</h4><p>Two parallel conductors carrying currents in the same direction attract. If their currents are in opposite directions, they repel. The forces arise from the interaction of the magnetic fields produced by the currents.</p></div><div><h4 class="text-lg font-bold text-white mb-2">What changes the motor turning effect?</h4><p>The turning effect on a current-carrying coil in a magnetic field increases when the number of turns, the current or the magnetic field strength is increased.</p></div><div><h4 class="text-lg font-bold text-white mb-2">Induction and Lenz's law</h4><p>An induced e.m.f. is produced when the magnetic field through a conductor or coil changes. A faster rate of change and a greater number of turns increase the induced e.m.f. The induced current acts in a direction that opposes the change producing it.</p></div></div></div><h3 class="text-2xl font-bold text-white mt-10 mb-4">Interactive: Electromagnetic Induction</h3>
                 <p class="text-sm text-gray-400 mb-4">Drag the magnet quickly in and out of the coil. The faster you move it (rate of change), the larger the induced voltage on the galvanometer. Observe the graph plot the EMF.</p>
                 <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
                     <div class="canvas-container shadow-glow-blue relative">
