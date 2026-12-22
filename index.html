@@ -236,8 +236,8 @@
                 <p><span class="term">Magnetic Field:</span> A defined region in which a magnetic pole experiences a force. Outside a bar magnet, magnetic field lines run from the North pole to the South pole. Inside the magnet, they return from South to North, forming continuous closed loops. At any point, the field direction is the direction in which a north pole of a small compass would be pushed. Closer field lines represent a stronger magnetic field.</p>
             </div>
 
-            <!-- NEW: Methods of Magnetisation & Demagnetisation <span class="text-xs font-semibold text-premium-yellow">ENRICHMENT — not a specified 5054 learning objective</span> -->
-            <h3 class="text-2xl font-bold text-white mt-10 mb-4">Methods of Magnetisation & Demagnetisation</h3>
+            <!-- ENRICHMENT — not a specified 5054 learning objective -->
+            <h3 class="text-2xl font-bold text-white mt-10 mb-4">Methods of Magnetisation & Demagnetisation <span class="text-sm font-semibold text-premium-yellow">(Enrichment — not required)</span></h3>
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
                 <div class="glass-panel p-6 rounded-xl border border-gray-800">
                     <h4 class="text-lg font-bold text-premium-green mb-3 flex items-center"><svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg> Magnetisation</h4>
@@ -714,7 +714,7 @@
                     </div>
                 </div>
             </div>
-        </section>
+        <div class="glass-panel p-6 rounded-xl border-l-4 border-premium-blue mt-10"><h3 class="text-2xl font-bold text-white mb-4">4.3 Electric Circuits — Syllabus Notes</h3><p class="text-sm text-premium-yellow font-semibold mb-4">Core Cambridge 5054 content</p><div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-gray-300 leading-relaxed"><div><h4 class="text-lg font-bold text-white mb-2">Series circuits</h4><ul class="list-disc pl-5 space-y-2"><li>The current is the same at every point in a series circuit.</li><li>The total potential difference across the components equals the sum of their individual potential differences.</li><li>For resistors in series: $R_{total}=R_1+R_2+\cdots$.</li></ul></div><div><h4 class="text-lg font-bold text-white mb-2">Parallel circuits</h4><ul class="list-disc pl-5 space-y-2"><li>The potential difference across each parallel branch is the same.</li><li>Total current entering a junction equals total current leaving it.</li><li>For two resistors in parallel: $\frac{1}{R_{total}}=\frac{1}{R_1}+\frac{1}{R_2}$.</li></ul></div><div><h4 class="text-lg font-bold text-white mb-2">Circuit components and sensors</h4><ul class="list-disc pl-5 space-y-2"><li>An NTC thermistor has a resistance that decreases as its temperature increases.</li><li>An LDR has a resistance that decreases as light intensity increases.</li><li>Thermistors and LDRs can be used as input sensors in a circuit.</li></ul></div><div><h4 class="text-lg font-bold text-white mb-2">Potential divider</h4><p>Two resistors in series divide the supply potential difference. The potential differences are proportional to the resistances:</p><p class="text-center text-xl text-premium-yellow my-3">$\frac{R_1}{R_2}=\frac{V_1}{V_2}$</p><p>Changing the resistance of a thermistor or LDR changes the share of the supply voltage across each component.</p></div></div><div class="mt-5 p-4 rounded-lg bg-black/30 text-sm text-gray-300"><strong class="text-white">Exam method:</strong> Draw the circuit with standard symbols, place an ammeter in series and a voltmeter in parallel, identify the known quantities, write the relevant relationship, substitute values with units, and check that the answer is physically sensible.</div></div></section>
 
         <!-- ========================================== -->
         <!-- SECTION: PRACTICAL ELECTRICITY             -->
@@ -935,7 +935,7 @@
                 <div id="fault-status" class="mt-4 bg-black/40 p-4 rounded-lg text-sm text-gray-300 border-l-2 border-premium-red">Casing is safely earthed and at 0 V. Click "Simulate Fault" to see what happens.</div>
             </div>
             <div class="info-card mb-10">
-                <p><span class="term">The physics:</span> Because the earth wire has an extremely <strong>low resistance</strong> path straight to the ground, when the live wire touches the case, a very <strong>large current</strong> suddenly flows from live → case → earth wire → ground. This huge surge instantly <strong>blows the fuse</strong> (or trips the circuit breaker) in the live wire, disconnecting the supply before anyone touching the case could receive a dangerous shock. Without the earth wire, the case itself would become live at mains voltage — touching it could be fatal.</p>
+                <p><span class="term">The physics:</span> When the live wire touches an earthed metal case, the earth conductor provides a low-resistance path for fault current. The large current should cause the fuse to melt or the circuit breaker to trip, disconnecting the supply. This reduces the risk of electric shock, but the case may become live during the fault. Never touch or use a faulty appliance.</p>
             </div>
 
             <!-- 7. EARTHING / DOUBLE INSULATION -->
@@ -979,7 +979,7 @@
             </div>
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-10">
                 <div class="info-card red">
-                    <p><span class="term">Switch in live wire:</span> Switching off <strong>fully isolates</strong> the appliance from mains voltage — safe to touch internal live parts (though you should still unplug/isolate before repairing).</p>
+                    <p><span class="term">Switch in live wire:</span> Switching off disconnects the appliance from the live supply. This is safer than switching the neutral, but unplug or safely isolate the appliance before inspection or repair.</p>
                 </div>
                 <div class="info-card">
                     <p><span class="term">Fuse/breaker in live wire:</span> When it blows/trips, it <strong>cuts the live supply</strong> at the earliest point, before the fault current can reach the rest of the appliance or its casing.</p>
@@ -1045,7 +1045,7 @@
                 <!-- 3D INTERACTIVE SOLENOID -->
                 <div class="glass-panel p-6 rounded-xl border border-gray-800 flex flex-col">
                     <h4 class="text-lg font-bold text-premium-blue mb-2">3D Interactive Solenoid</h4>
-                    <p class="text-sm text-gray-300 mb-4">The magnetic field pattern around a solenoid is identical to that of a bar magnet. <span class="text-premium-yellow">Drag to rotate the 3D model.</span></p>
+                    <p class="text-sm text-gray-300 mb-4">The magnetic field pattern around a solenoid is similar to that of a bar magnet. Increasing the current increases the field strength; reversing the current reverses the field direction. <span class="text-premium-yellow">Drag to rotate the 3D model.</span></p>
                     
                     <div id="three-solenoid-container" class="w-full flex-1 min-h-[250px] relative rounded-xl border border-gray-700 bg-[#050505] overflow-hidden cursor-move shadow-glow-blue">
                         <!-- Three.js Canvas injected here -->
@@ -1370,7 +1370,7 @@
                     <h3 class="text-2xl font-bold text-white mb-4">Definitions & In-Depth Explanation</h3>
                     <ul class="space-y-4 text-gray-300">
                         <li><strong class="text-white">Cathode Ray Oscilloscope (CRO):</strong> An instrument used to display, measure, and analyze waveforms of electrical signals. It operates by firing an electron beam (cathode ray) at a fluorescent screen.</li>
-                        <li><strong class="text-white">X and Y Plates (In-Depth):</strong> The Y-plates deflect the electron beam vertically based on the input voltage (controlled by the Y-Gain). The X-plates deflect the beam horizontally at a steady rate, sweeping from left to right to represent time (controlled by the Timebase circuit).</li>
+                        <li><strong class="text-white">Syllabus scope:</strong> The internal construction of an oscilloscope is not required. Focus on reading the displayed waveform and using the Y-gain and timebase to calculate potential difference and short time intervals.</li>
                         <li><strong class="text-white">Measuring DC vs AC:</strong> A DC signal will appear as a single flat horizontal line shifted above or below the center zero line. An AC signal will appear as a continuous sine wave oscillating across the center zero line.</li>
                     </ul>
                 </div>
@@ -3417,7 +3417,7 @@
                     faultAnimT++;
                     if (faultAnimT > 90 && !fuseBlown) {
                         fuseBlown = true;
-                        faultStatus.innerHTML = '✅ The huge surge current blew the fuse in the live wire almost instantly — the circuit is now safely broken <strong>before</strong> anyone could get an electric shock from the case.';
+                        faultStatus.innerHTML = '✅ The protective device has disconnected the supply after the fault current flowed through the earth path. This reduces the risk of shock; it does not mean the appliance was safe to touch during the fault.';
                     }
                 }
 
