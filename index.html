@@ -200,7 +200,7 @@
                 <!-- Static Information Cards -->
                 <div class="glass-panel p-8 rounded-2xl border-t-2 border-premium-yellow">
                     <h3 class="text-2xl font-bold text-white mb-3">4.1 Simple Magnetism</h3>
-                    <p class="text-gray-400 leading-relaxed">Understand the foundational forces between magnetic poles, methods of magnetisation/demagnetisation, and how to map magnetic field patterns.</p>
+                    <p class="text-gray-400 leading-relaxed">Understand forces between magnetic poles and magnetic materials, induced magnetism, magnetic field patterns, field direction and relative field strength.</p>
                 </div>
                 
                 <div class="glass-panel p-8 rounded-2xl border-t-2 border-premium-blue">
@@ -237,7 +237,7 @@
             </div>
 
             <!-- ENRICHMENT — not a specified 5054 learning objective -->
-            <h3 class="text-2xl font-bold text-white mt-10 mb-4">Methods of Magnetisation & Demagnetisation <span class="text-sm font-semibold text-premium-yellow">(Enrichment — not required)</span></h3>
+            <div class="glass-panel p-6 rounded-xl border border-gray-800 mb-8"><h3 class="text-xl font-bold text-white mb-3">Uses of permanent magnets and electromagnets</h3><p class="text-gray-300">Permanent magnets provide a steady magnetic field, for example in compasses and some loudspeakers. Electromagnets can be switched on and off and their strength can be changed by changing the current; examples include relays and lifting cranes for scrap iron or steel.</p></div><h3 class="text-2xl font-bold text-white mt-10 mb-4">Methods of Magnetisation & Demagnetisation <span class="text-sm font-semibold text-premium-yellow">(Enrichment — not required)</span></h3>
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
                 <div class="glass-panel p-6 rounded-xl border border-gray-800">
                     <h4 class="text-lg font-bold text-premium-green mb-3 flex items-center"><svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg> Magnetisation</h4>
@@ -331,6 +331,8 @@
                     <canvas id="efieldCanvas" height="300"></canvas>
                 </div>
             </div>
+
+            <div class="info-card blue"><p><span class="term">Simple electric-field patterns:</span> Field lines show the direction of the force on a positive test charge. Around an isolated positive point charge, lines point radially outwards; around a negative charge, they point radially inwards. Around a charged conducting sphere, the field is radial outside the sphere. Between oppositely charged parallel plates, the field is approximately uniform: straight, parallel lines directed from the positive plate to the negative plate. Field lines do not cross.</p></div>
 
             <h3 class="text-2xl font-bold text-white mt-10 mb-4">Current, Voltage, Resistance & Meters</h3>
             
@@ -871,7 +873,7 @@
             <!-- 4. TRIP SWITCHES -->
             <h3 class="text-2xl font-bold text-white mb-4">Trip Switches (Circuit Breakers)</h3>
             <div class="info-card mb-6">
-                <p><span class="term">Operation:</span> A trip switch (MCB/circuit breaker) monitors the current flowing through it. If the current exceeds a set safe value, an internal electromagnet (or bimetallic strip) is triggered, which mechanically flips the switch to <strong>instantly break the circuit</strong> — much faster than a fuse wire melting.</p>
+                <p><span class="term">Operation:</span> A trip switch (MCB/circuit breaker) monitors the current flowing through it. If the current is sufficiently above the circuit breaker's rating, its thermal or magnetic mechanism opens the contacts and disconnects the circuit. The operating time depends on the size and duration of the overcurrent and the breaker's trip characteristic.</p>
             </div>
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-10">
                 <div class="glass-panel p-6 rounded-xl">
@@ -879,7 +881,7 @@
                     <ul class="text-sm text-gray-300 space-y-2 list-disc list-inside">
                         <li>Thin wire that <strong>melts</strong> (one-time use) when current is too high.</li>
                         <li>Cheap, but must be physically <strong>replaced</strong> after it blows.</li>
-                        <li>Reacts slightly slower — takes a moment to heat up and melt.</li>
+                        <li>The fuse element heats and melts when the current is high enough for long enough. Its operating time depends on the magnitude and duration of the overcurrent.</li>
                     </ul>
                 </div>
                 <div class="glass-panel p-6 rounded-xl">
@@ -887,7 +889,7 @@
                     <ul class="text-sm text-gray-300 space-y-2 list-disc list-inside">
                         <li>Uses an electromagnet/bimetallic strip to flip mechanically.</li>
                         <li>Can simply be <strong>reset</strong> (switched back on) — no replacement needed.</li>
-                        <li>Reacts almost instantly, giving better protection.</li>
+                        <li>Its operating time depends on the magnitude and duration of the overcurrent and the breaker's trip characteristic; it is not accurate to say that every circuit breaker always operates faster than every fuse.</li>
                     </ul>
                 </div>
             </div>
@@ -982,7 +984,7 @@
                     <p><span class="term">Switch in live wire:</span> Switching off disconnects the appliance from the live supply. This is safer than switching the neutral, but unplug or safely isolate the appliance before inspection or repair.</p>
                 </div>
                 <div class="info-card">
-                    <p><span class="term">Fuse/breaker in live wire:</span> When it blows/trips, it <strong>cuts the live supply</strong> at the earliest point, before the fault current can reach the rest of the appliance or its casing.</p>
+                    <p><span class="term">Fuse/breaker in live wire:</span> When it blows or trips, it disconnects the live supply so the circuit is no longer connected to the live mains. The protective device operates after fault current begins; it does not prevent the initial fault current.</p>
                 </div>
             </div>
 
@@ -1280,8 +1282,8 @@
                     <h3 class="text-2xl font-bold text-white mb-4">Definitions & In-Depth Explanation</h3>
                     <ul class="space-y-4 text-gray-300">
                         <li><strong class="text-white">Faraday's Law & Lenz's Law (In-Depth):</strong> Faraday discovered that a changing magnetic environment (flux) induces an EMF. The size of this EMF is directly proportional to the rate of change of flux. Lenz's Law is a consequence of the conservation of energy: the induced current will create a magnetic field that actively resists the motion that created it (e.g., pushing a North pole into a coil induces a North pole to repel it).</li>
-                        <li><strong class="text-white">A.C. Generator Function:</strong> As the coil rotates, it continuously cuts the magnetic field lines. The angle of cutting changes, which is why the output is an alternating sine wave. At 90° (horizontal), it cuts the lines fastest, giving peak voltage. At 0° (vertical), it slides parallel to the lines, giving zero voltage.</li>
-                        <li><strong class="text-white">Transformer Core Laminations:</strong> The iron core is laminated (made of thin slices separated by insulation) to reduce <strong>eddy currents</strong>. These are unwanted currents induced in the core itself that would cause massive energy loss in the form of heat.</li>
+                        <li><strong class="text-white">A.C. Generator Function:</strong> As the coil rotates, the rate at which it cuts magnetic field lines changes, producing an alternating e.m.f. The e.m.f. is greatest when the coil cuts the field lines at the greatest rate (the plane of the coil is parallel to the field). It is zero when the coil moves parallel to the field lines (the plane of the coil is perpendicular to the field).</li>
+                        <li><strong class="text-white">Transformer core laminations (enrichment):</strong> Laminating an iron core reduces eddy-current losses. Detailed eddy-current theory is not a specified 5054 learning objective.</li>
                     </ul>
                 </div>
                 <div class="glass-panel p-6 rounded-xl border-t-2 border-gray-700">
@@ -1369,7 +1371,7 @@
                 <div class="glass-panel p-6 rounded-xl border-l-4 border-gray-500">
                     <h3 class="text-2xl font-bold text-white mb-4">Definitions & In-Depth Explanation</h3>
                     <ul class="space-y-4 text-gray-300">
-                        <li><strong class="text-white">Cathode Ray Oscilloscope (CRO):</strong> An instrument used to display, measure, and analyze waveforms of electrical signals. It operates by firing an electron beam (cathode ray) at a fluorescent screen.</li>
+                        <li><strong class="text-white">Cathode Ray Oscilloscope (CRO):</strong> An instrument used to display electrical waveforms. Its internal construction is not required by the 5054 syllabus.</li>
                         <li><strong class="text-white">Syllabus scope:</strong> The internal construction of an oscilloscope is not required. Focus on reading the displayed waveform and using the Y-gain and timebase to calculate potential difference and short time intervals.</li>
                         <li><strong class="text-white">Measuring DC vs AC:</strong> A DC signal will appear as a single flat horizontal line shifted above or below the center zero line. An AC signal will appear as a continuous sine wave oscillating across the center zero line.</li>
                     </ul>
